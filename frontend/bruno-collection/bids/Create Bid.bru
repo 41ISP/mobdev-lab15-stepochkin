@@ -1,0 +1,26 @@
+meta {
+  name: Create Bid
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{base_url}}/api/items/:id/bids
+  body: json
+  auth: bearer
+}
+
+params:path {
+  id: 1
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "amount": 85000
+  }
+}
+

@@ -1,0 +1,16 @@
+meta {
+  name: Get My Bids
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{base_url}}/api/bids/my
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+

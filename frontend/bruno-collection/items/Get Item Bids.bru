@@ -1,0 +1,16 @@
+meta {
+  name: Get Item Bids
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{base_url}}/api/items/:id/bids
+  body: none
+  auth: none
+}
+
+params:path {
+  id: 1
+}
+
