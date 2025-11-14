@@ -1,0 +1,25 @@
+meta {
+  name: Create Item
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base_url}}/api/items
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "title": "iPhone 14",
+    "description": "Новый iPhone 14 в идеальном состоянии, все аксессуары в комплекте",
+    "price": 80000,
+    "imageUrl": "https://example.com/iphone.jpg"
+  }
+}
+

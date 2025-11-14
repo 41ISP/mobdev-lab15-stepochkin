@@ -1,0 +1,391 @@
+.back-link {
+  color: white;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 1vw;
+  margin-bottom: 3vh;
+  font-size: clamp(0.9rem, 1.8vw, 1.1rem);
+  padding: 1vh 1.5vw;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 0.8vw;
+  transition: all 0.3s;
+}
+
+.back-link:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-0.5vw);
+}
+
+.item-detail {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5vw;
+  overflow: hidden;
+  box-shadow: 0 0.4vh 1.2vh rgba(0,0,0,0.2);
+  border: 0.1vh solid rgba(255,255,255,0.3);
+}
+
+.item-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3vw;
+  padding: 3vh;
+  resize: horizontal;
+  min-width: 50vw;
+  max-width: 100%;
+}
+
+.item-image-large {
+  width: 100%;
+  height: 40vh;
+  object-fit: cover;
+  border-radius: 1.2vw;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 0.4vh 1.2vh rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.item-image-large:hover {
+  transform: scale(1.02);
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  resize: vertical;
+  min-height: 30vh;
+  max-height: 80vh;
+}
+
+.item-status {
+  display: inline-block;
+  padding: 0.8vh 1.5vw;
+  border-radius: 1.6vw;
+  font-size: clamp(0.8rem, 1.6vw, 1rem);
+  font-weight: 500;
+  width: fit-content;
+  box-shadow: 0 0.2vh 0.4vh rgba(0,0,0,0.1);
+}
+
+.status-active {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  color: white;
+}
+
+.item-title-large {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.item-seller-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5vw;
+  padding: 1.5vh;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 1.2vw;
+  border: 0.1vh solid rgba(102, 126, 234, 0.2);
+}
+
+.seller-avatar {
+  width: clamp(40px, 5vw, 60px);
+  height: clamp(40px, 5vw, 60px);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0.2vh 0.6vh rgba(0,0,0,0.2);
+}
+
+.seller-details {
+  flex: 1;
+}
+
+.seller-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.seller-date {
+  font-size: clamp(0.7rem, 1.4vw, 0.9rem);
+  color: #7f8c8d;
+}
+
+.item-description-full {
+  color: #555;
+  line-height: 1.8;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  padding: 1.5vh;
+  background: rgba(102, 126, 234, 0.05);
+  border-radius: 1vw;
+  border-left: 0.3vh solid #667eea;
+}
+
+.price-section {
+  padding: 2.5vh;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  border-radius: 1.2vw;
+  border: 0.1vh solid rgba(102, 126, 234, 0.2);
+}
+
+.starting-price {
+  font-size: clamp(0.8rem, 1.6vw, 1rem);
+  color: #7f8c8d;
+  margin-bottom: 1vh;
+}
+
+.current-price {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: bold;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 2vh;
+}
+
+.highest-bid {
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  color: #e74c3c;
+  font-weight: 600;
+  margin-bottom: 2vh;
+}
+
+.bid-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vh;
+}
+
+.bid-input {
+  padding: 1.5vh 2vw;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  border: 0.2vh solid #ddd;
+  border-radius: 0.8vw;
+  outline: none;
+  transition: all 0.3s;
+  background: white;
+}
+
+.bid-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.3vh rgba(102, 126, 234, 0.2);
+}
+
+.bid-error {
+  color: #e74c3c;
+  font-size: clamp(0.85rem, 1.6vw, 1rem);
+}
+
+.btn-bid {
+  padding: 1.5vh 3vw;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  font-weight: 600;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 0.8vw;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 0.2vh 0.6vh rgba(0,0,0,0.2);
+}
+
+.btn-bid:hover:not(:disabled) {
+  transform: translateY(-0.2vh);
+  box-shadow: 0 0.4vh 1vh rgba(0,0,0,0.3);
+}
+
+.btn-bid:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.btn-delete {
+  padding: 1.5vh 3vw;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  font-weight: 600;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border: none;
+  border-radius: 0.8vw;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 1.5vh;
+  box-shadow: 0 0.2vh 0.6vh rgba(0,0,0,0.2);
+}
+
+.btn-delete:hover {
+  transform: translateY(-0.2vh);
+  box-shadow: 0 0.4vh 1vh rgba(0,0,0,0.3);
+}
+
+.bids-section {
+  padding: 3vh;
+  border-top: 0.1vh solid rgba(236, 240, 241, 0.5);
+  resize: vertical;
+  min-height: 20vh;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.bids-section::-webkit-scrollbar {
+  width: 0.8vw;
+}
+
+.bids-section::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.05);
+  border-radius: 1vw;
+}
+
+.bids-section::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 1vw;
+}
+
+.bids-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2vh;
+}
+
+.bids-title {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.bids-count {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.5vh 1.5vw;
+  border-radius: 1.2vw;
+  font-size: clamp(0.8rem, 1.6vw, 1rem);
+  font-weight: 600;
+  box-shadow: 0 0.2vh 0.4vh rgba(0,0,0,0.2);
+}
+
+.bids-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vh;
+}
+
+.bid-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2vh;
+  background: rgba(102, 126, 234, 0.05);
+  border-radius: 1.2vw;
+  border-left: 0.4vh solid #667eea;
+  transition: all 0.3s;
+}
+
+.bid-item:hover {
+  background: rgba(102, 126, 234, 0.1);
+  transform: translateX(0.5vw);
+}
+
+.bid-item.highest-bid-item {
+  background: linear-gradient(135deg, rgba(255, 243, 205, 0.8) 0%, rgba(243, 156, 18, 0.2) 100%);
+  border-left-color: #f39c12;
+  box-shadow: 0 0.2vh 0.6vh rgba(243, 156, 18, 0.3);
+}
+
+.bid-user {
+  display: flex;
+  align-items: center;
+  gap: 1.5vw;
+}
+
+.bid-avatar {
+  width: clamp(36px, 4.5vw, 50px);
+  height: clamp(36px, 4.5vw, 50px);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: clamp(0.7rem, 1.6vw, 1rem);
+  box-shadow: 0 0.2vh 0.4vh rgba(0,0,0,0.2);
+}
+
+.bid-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.bid-username {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.bid-time {
+  font-size: clamp(0.7rem, 1.4vw, 0.9rem);
+  color: #7f8c8d;
+}
+
+.bid-amount {
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  font-weight: bold;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.highest-badge {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+  color: white;
+  padding: 0.5vh 1.5vw;
+  border-radius: 1.2vw;
+  font-size: clamp(0.7rem, 1.4vw, 0.9rem);
+  font-weight: 600;
+  margin-left: 1.5vw;
+  box-shadow: 0 0.2vh 0.4vh rgba(0,0,0,0.2);
+}
+
+.no-bids {
+  text-align: center;
+  padding: 4vh 2vw;
+  color: #7f8c8d;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 6vh 2vw;
+  color: white;
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+}
+
+@media (max-width: 768px) {
+  .item-header {
+    grid-template-columns: 1fr;
+    resize: none;
+    min-width: 100%;
+  }
+
+  .item-info {
+    resize: none;
+    max-height: none;
+  }
+
+  .bids-section {
+    resize: none;
+    max-height: none;
+  }
+}

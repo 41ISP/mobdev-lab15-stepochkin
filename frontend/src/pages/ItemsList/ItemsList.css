@@ -1,0 +1,215 @@
+.page-header {
+  margin-bottom: 4vh;
+}
+
+.page-header h1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: white;
+  text-shadow: 0 0.2vh 0.6vh rgba(0,0,0,0.3);
+}
+
+.stats {
+  display: flex;
+  gap: 2vw;
+  margin-bottom: 4vh;
+  padding: 2.5vh;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5vw;
+  box-shadow: 0 0.4vh 1.2vh rgba(0,0,0,0.15);
+  flex-wrap: wrap;
+  border: 0.1vh solid rgba(255,255,255,0.3);
+}
+
+.stat-item {
+  flex: 1;
+  text-align: center;
+  min-width: 15vw;
+  padding: 1vh;
+  border-radius: 1vw;
+  transition: all 0.3s;
+}
+
+.stat-item:hover {
+  background: rgba(102, 126, 234, 0.1);
+  transform: translateY(-0.3vh);
+}
+
+.stat-value {
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  font-weight: bold;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: block;
+}
+
+.stat-label {
+  color: #7f8c8d;
+  font-size: clamp(0.8rem, 1.5vw, 1rem);
+  margin-top: 0.5vh;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(25vw, 1fr));
+  gap: 2.5vw;
+}
+
+.item-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5vw;
+  overflow: hidden;
+  box-shadow: 0 0.4vh 1.2vh rgba(0,0,0,0.15);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: all 0.3s;
+  border: 0.1vh solid rgba(255,255,255,0.3);
+  resize: horizontal;
+  min-width: 20vw;
+  max-width: 100%;
+}
+
+.item-card:hover {
+  transform: translateY(-0.8vh) scale(1.02);
+  box-shadow: 0 0.8vh 2vh rgba(0,0,0,0.25);
+}
+
+.item-image {
+  width: 100%;
+  height: 25vh;
+  object-fit: cover;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  transition: transform 0.3s;
+}
+
+.item-card:hover .item-image {
+  transform: scale(1.1);
+}
+
+.item-content {
+  padding: 2.5vh;
+}
+
+.item-title {
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 1vh;
+}
+
+.item-description {
+  color: #7f8c8d;
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  margin-bottom: 1.5vh;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.5;
+}
+
+.item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5vh;
+  padding-top: 1.5vh;
+  border-top: 0.1vh solid rgba(236, 240, 241, 0.5);
+}
+
+.item-price {
+  font-size: clamp(1.2rem, 2.8vw, 1.8rem);
+  font-weight: bold;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.item-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5vh;
+}
+
+.item-seller {
+  font-size: clamp(0.7rem, 1.2vw, 0.9rem);
+  color: #95a5a6;
+}
+
+.bid-info {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  color: #e74c3c;
+  font-weight: 500;
+  margin-top: 0.5vh;
+}
+
+.bid-count {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 0.3vh 1.2vw;
+  border-radius: 1.5vw;
+  font-size: clamp(0.7rem, 1.2vw, 0.9rem);
+  box-shadow: 0 0.2vh 0.4vh rgba(0,0,0,0.2);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.6vh 1.5vw;
+  border-radius: 1.5vw;
+  font-size: clamp(0.7rem, 1.2vw, 0.9rem);
+  font-weight: 500;
+  margin-bottom: 1vh;
+  box-shadow: 0 0.2vh 0.4vh rgba(0,0,0,0.1);
+}
+
+.status-active {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  color: white;
+}
+
+.no-items {
+  text-align: center;
+  padding: 8vh 2vw;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5vw;
+  border: 0.1vh solid rgba(255,255,255,0.2);
+}
+
+.no-items-icon {
+  font-size: clamp(3rem, 8vw, 5rem);
+  margin-bottom: 2vh;
+}
+
+.loading {
+  text-align: center;
+  padding: 6vh 2vw;
+  color: white;
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+}
+
+@media (max-width: 768px) {
+  .stats {
+    flex-direction: column;
+  }
+
+  .items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item-card {
+    resize: none;
+    min-width: 100%;
+  }
+}
