@@ -1,0 +1,1 @@
+{"name":"Маркетплейс","short_name":"Маркетплейс","description":"Маркетплейс для торговли товарами","start_url":"/","display":"standalone","background_color":"#ffffff","theme_color":"#2c3e50","lang":"en","scope":"/mobdev-lab15-stepochkin/","icons":[{"src":"vite.svg","sizes":"any","type":"image/svg+xml"}]}

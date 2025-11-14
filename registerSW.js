@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/mobdev-lab15-stepochkin/sw.js', { scope: '/mobdev-lab15-stepochkin/' })})}
